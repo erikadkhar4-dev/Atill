@@ -80,7 +80,7 @@
   }
   .hero-bg{
     position:absolute;inset:0;
-    background:url('images/bar.jpg'). center 30%/cover no-repeat;
+    background:url('/bar.jpg'). center 30%/cover no-repeat;
     filter:brightness(0.5) saturate(1.05);
     transform:scale(1.03);
   }
